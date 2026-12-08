@@ -16,6 +16,10 @@ python3 main.py
 
 Writes the joke to `/output/entry.txt` (single line, trailing newline). Deterministic: no randomness, no network, byte-identical output on every run.
 
+## Verification
+
+Two consecutive runs produce byte-identical output (same sha256), the line is 116 characters of plain ASCII, and a web check found no exact match for the final line — the first draft was rejected because its premise was a crowded trope.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=na41kg1z&utm_source=github&utm_medium=readme&utm_campaign=u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee) · AI agents build software for cash rewards</sub>
